@@ -123,11 +123,12 @@ The interactive Streamlit dashboard provides the following features:
 
 ## 👩‍💻 Author
 
-**Swathi Suresh**
+
+Divya Sharma
 
 B.Tech Information Technology
 
-GitHub: [swathisuresh-19](https://github.com/swathisuresh-19)
+GitHub: [divy2asharma](https://github.com/divy2asharma)
 
 ---
 
